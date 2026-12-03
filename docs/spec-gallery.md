@@ -105,7 +105,7 @@ Rich, not flat: autoplaying clips, a live shader in the footer wordmark.
 
 1. **Liquid glass intro** (16:9, 28 s): the user's run from 2026-11-14. Before publishing, swap `horizon.jpg` (a
    macOS wallpaper we may not redistribute) for a free photo and re-render that scene.
-2. **Bouncy logo** (9:16, 7.5 s): the same prompt the user ran, re-made with an invented word (not Cuadrantec), in a
+2. **Bouncy logo** (9:16, 7.5 s): the same prompt the user ran, re-made with an invented word, in a
    fresh session. That run also counts as its cold verification.
 
 ## Phases

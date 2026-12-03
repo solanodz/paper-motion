@@ -54,7 +54,6 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
             </Link>
             <nav className="cells text-[13px] [&>*]:h-full max-sm:[&>*]:px-3">
               <Link href="/" className="cell">Gallery</Link>
-              <Link href="/pedir" className="cell"><span className="sm:hidden">Pedir</span><span className="hidden sm:inline">Pedí tu video</span></Link>
               <a href="/llms.txt" className="cell hidden font-mono text-[12px] sm:flex">llms.txt</a>
               <a href="https://github.com/solanodz/paper-motion" className="cell">GitHub</a>
             </nav>
